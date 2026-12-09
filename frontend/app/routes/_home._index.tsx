@@ -21,7 +21,7 @@ export async function loader({ request }: Route.LoaderArgs) {
       query: {
         limit: Number(size),
         offset: Number(size) * (Number(page) - 1),
-        tag
+        tag: tag || undefined,
       },
     },
   });

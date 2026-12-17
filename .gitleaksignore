@@ -1,0 +1,3 @@
+# Image tags are commit SHAs, not keys.
+80b071976a3c0c03fb19bbe663dacb7c2053fa9a:k8s/api.yaml:generic-api-key:30
+80b071976a3c0c03fb19bbe663dacb7c2053fa9a:k8s/migrate.yaml:generic-api-key:14
